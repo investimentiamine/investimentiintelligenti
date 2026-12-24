@@ -17,7 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog", changeFrequency: "weekly", priority: 0.9 },
     { path: "/educazione-finanziaria", changeFrequency: "weekly", priority: 0.7 },
     { path: "/domande-frequenti", changeFrequency: "monthly", priority: 0.7 },
-    { path: "/contatti", changeFrequency: "yearly", priority: 0.8 },
     { path: "/libro", changeFrequency: "yearly", priority: 0.6 },
     { path: "/strumenti/massimale-invalidita", changeFrequency: "yearly", priority: 0.6 },
     { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.2 },

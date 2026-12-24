@@ -6,6 +6,12 @@ const NOINDEX_HEADERS = [
 ];
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      // Pagina rimossa: il redirect permanente porta alla home e la fa uscire dagli indici di ricerca.
+      { source: "/contatti", destination: "/", permanent: true },
+    ];
+  },
   async headers() {
     return [
       // La pagina /regalo e le sue immagini (public/regalo/*).
