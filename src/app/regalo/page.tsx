@@ -387,8 +387,8 @@ export default function RegaloPage() {
               <p className="font-bold text-lg lg:text-xl leading-snug">Importante: tieni d&rsquo;occhio WhatsApp</p>
             </div>
             <p className="text-blue-100/80 text-sm lg:text-base leading-relaxed">
-              Dopo la richiesta riceverai un messaggio su WhatsApp dal numero dello studio{" "}
-              <strong className="text-white whitespace-nowrap">+39 351 897 1482</strong>{" "}per confermare l&rsquo;indirizzo di spedizione.
+              Dopo la richiesta riceverai un messaggio WhatsApp dal mio team, da questo numero:{" "}
+              <strong className="text-white whitespace-nowrap">+39 345 702 7522</strong>, per confermare l&rsquo;indirizzo di spedizione.
             </p>
             <div className="rounded-2xl bg-[#25D366]/15 border border-[#25D366]/50 p-4 lg:p-5">
               <p className="text-white font-bold leading-relaxed">
